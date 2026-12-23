@@ -1,10 +1,10 @@
 # Silmari Privacy Policy
 
-This is the owner-approved draft. It is written in plain English and has not been reviewed by a lawyer.
+This version was approved by the owner on 2026-12-23. It is written in plain English and has not been reviewed by a lawyer.
 
 ## Who we are
 
-Silmari is a Mac web browser with an AI assistant. It is offered free to a small family group. Contact: privacy@silmari.ai.
+Silmari is a web browser with an AI assistant. It runs on Mac and Windows. It is a paid product with a trial. Contact: privacy@silmari.ai.
 
 ## What we collect
 
@@ -13,10 +13,25 @@ Silmari is a Mac web browser with an AI assistant. It is offered free to a small
 - How much you used the assistant's cloud computer, so we can see our costs.
 - Your chats with the assistant, stored encrypted for you alone. We cannot read them.
 - Crash reports, only if you turn them on. They are off unless you choose otherwise.
+- Share diagnostics, on by default: it sends timings and error codes, never chat text or page text, to help fix problems. You can turn it off in Settings (the switch is called "Share diagnostics").
+- Where you came from: the link tags you arrived with (campaign tags such as utm_source, and ad click ids) are kept on your account, so we can learn which posts and ads work.
+- The field you work in (Legal, Accounting and so on). After you pay we ask for it once, to shape the product.
+
+## Website analytics
+
+We use Plausible for counts on our website and sign-in pages. It uses no cookies and keeps no personal data. The sign-in and checkout pages send a few events to it: sign up, checkout started, and purchase with its amount. These events carry no email address and no account id.
+
+## Payments
+
+Payments are handled by Stripe. We never see your card number.
+
+## Ads
+
+When you pay, we may tell Meta and Google that a purchase happened, so they can count their ads. We send your email address in a scrambled (hashed) form, and the ad click id if you came from an ad. We do not do this if your browser sends Global Privacy Control. We also do not do it if you ask us not to: email privacy@silmari.ai.
 
 ## What we do not collect
 
-- Your browsing, history, bookmarks and saved passwords. They stay on your Mac.
+- Your browsing, history, bookmarks and saved passwords. They stay on your computer.
 - Your files, unless the assistant reads them with your permission.
 - Any page content, file or personal data in crash reports.
 
@@ -30,7 +45,7 @@ All cloud data and cloud computers are in the United States.
 
 ## Sharing
 
-We do not sell or share your data. We show no ads and use no tracking.
+We do not sell your data. We show no ads in Silmari. Apart from the purchase count we may send to Meta and Google (see Ads), we do not give your data to other companies for their own use.
 
 ## Health information
 
